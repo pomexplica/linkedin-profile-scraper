@@ -20,7 +20,7 @@ LinkedIn shows logged-out visitors two versions of a profile. Famous and "creato
 
 ## Pricing
 
-**No login, no cookies, no LinkedIn account at risk. You pay only for profiles delivered: $0.002 per profile.** Profiles that don't exist and invalid inputs are listed with the reason and never charged.
+**No login or cookies needed from you. You pay only for profiles delivered: $0.002 per profile.** Profiles that don't exist and invalid inputs are listed with the reason and never charged.
 
 That is the free-plan price; Apify paid plans (Bronze, Silver, Gold) pay less per item.
 
