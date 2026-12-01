@@ -55,6 +55,10 @@ claude mcp add linkedin-profile "https://mcp.apify.com?tools=pomlabs/linkedin-pr
 - [Find similar profiles to a LinkedIn profile](https://apify.com/pomlabs/linkedin-profile-scraper/examples/similar-linkedin-profiles)
 - [Enrich a list of LinkedIn profile URLs](https://apify.com/pomlabs/linkedin-profile-scraper/examples/enrich-linkedin-profile-urls)
 
+## Support, feedback and requests
+
+Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **pomexplica+support@gmail.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
+
 ## More Actors by Pom Labs
 
 - [YouTube Transcript Scraper: Translate, No Login · $3/1K](https://apify.com/pomlabs/youtube-transcript-scraper?utm_source=github&utm_medium=readme&utm_campaign=linkedin-profile-scraper)
